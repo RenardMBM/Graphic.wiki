@@ -51,10 +51,14 @@ This page contains information about class ‘Matrix‘. Matricies are basic alg
 #include "Matrix.h"
 
 int main(){
-    Matrix<long long> mat(10, 10, 2);
+    Matrix<long long> mat(2, 2, 1);
     std::cout << mat;
     return 0;
 }
+/*
+1 1
+1 1
+*/
 ```
 
 
