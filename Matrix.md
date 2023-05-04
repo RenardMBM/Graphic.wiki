@@ -2,7 +2,7 @@ This page contains information about class ‘Matrix‘. Matricies are basic alg
 
 # Initialization:
 
-1. ` Matrix(size_t n)` – creates zero square matrix with `n` rows and `n` columns;
+1. `Matrix(size_t n)` – creates zero square matrix with `n` rows and `n` columns;
 2. `Matrix(size_t n, size_t m)` – creates zero matrix with `n` rows and `m` columns;
 3. `Matrix(size_t n, size_t m, T value)` – creates matrix filled `value` with `n` rows and `m` columns;
 4. `Matrix(const Matrix<T> &other)` – creates copy of other matrix same type of values;
