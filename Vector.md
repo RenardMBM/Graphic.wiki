@@ -15,7 +15,7 @@ This page contains information about class ‘Vector‘. Vectors are special cas
 3. `T` - type of vector's values;
 
 # Methods:
-1. `sizeType size()` – size of vector (count of matrix's values);
+1. `sizeType size()` – size of vector (count of vector's values);
 4. `floatType length()` – sqrt of scalar product vector with itself;
 5. `Vector<floatType> normalize()` – create new normalized vector;
 
